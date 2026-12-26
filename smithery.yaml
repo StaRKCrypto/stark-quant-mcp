@@ -1,0 +1,18 @@
+# Smithery configuration for StaRK Quant Data MCP
+# Remote Streamable HTTP server — no build step required.
+runtime: "typescript"
+startCommand:
+  type: "stdio"
+  configSchema:
+    type: "object"
+    properties:
+      starkApiKey:
+        type: "string"
+        description: "Optional StaRK Pro Pass key (STARK-PRO-...) for full datasets. Free tier works without a key."
+    required: []
+  commandFunction: |-
+    (config) => ({
+      command: 'node',
+      args: ['bin/stark-quant-mcp.js'],
+      env: config.starkApiKey ? { STARK_API_KEY: config.starkApiKey } : {}
+    })

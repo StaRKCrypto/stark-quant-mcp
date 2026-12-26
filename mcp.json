@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "stark-quant": {
+      "url": "https://stark-quant-api.pages.dev/mcp"
+    }
+  }
+}

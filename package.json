@@ -1,0 +1,35 @@
+{
+  "name": "stark-quant-mcp",
+  "version": "1.0.0",
+  "description": "Stdio bridge for the StaRK Quant Data MCP server: live Hyperliquid whale positions, 6-venue perp funding spreads and Polymarket edge markets.",
+  "type": "module",
+  "bin": {
+    "stark-quant-mcp": "bin/stark-quant-mcp.js"
+  },
+  "files": [
+    "bin",
+    "README.md",
+    "mcp.json",
+    "smithery.yaml",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/StaRKCrypto/stark-quant-mcp.git"
+  },
+  "homepage": "https://stark-quant-api.pages.dev",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "hyperliquid",
+    "whales",
+    "funding-rates",
+    "polymarket",
+    "crypto",
+    "stark"
+  ],
+  "license": "MIT"
+}
