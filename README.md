@@ -8,6 +8,12 @@ Live crypto market data for AI agents — **Hyperliquid whale positions**, **per
 
 Every response is fetched fresh from live upstream feeds. No mock or sample data.
 
+## Glama listing
+
+[![StaRK Quant Data MCP Server on Glama](https://glama.ai/mcp/servers/StaRKCrypto/stark-quant-mcp/badges/score.svg)](https://glama.ai/mcp/servers/StaRKCrypto/stark-quant-mcp)
+
+The server is listed on Glama: https://glama.ai/mcp/servers/StaRKCrypto/stark-quant-mcp. There you can browse its tools, check its quality score, and test it online with the [MCP Inspector](https://glama.ai/mcp/inspector) before installing it.
+
 ## Tools
 
 | Tool | What it returns |
