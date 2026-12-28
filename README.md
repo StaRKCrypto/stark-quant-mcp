@@ -43,6 +43,108 @@ Add to `~/.cursor/mcp.json` (or project `.cursor/mcp.json`):
 }
 ```
 
+### Windsurf
+
+Add to `~/.codeium/windsurf/mcp_config.json` (Windows: `%USERPROFILE%\.codeium\windsurf\mcp_config.json`). Note Windsurf names the remote URL field `serverUrl`, not `url`:
+
+```json
+{
+  "mcpServers": {
+    "stark-quant": {
+      "serverUrl": "https://stark-quant-api.pages.dev/mcp"
+    }
+  }
+}
+```
+
+Or use the local stdio bridge (Node.js ≥ 18):
+
+```json
+{
+  "mcpServers": {
+    "stark-quant": {
+      "command": "npx",
+      "args": ["-y", "stark-quant-mcp"]
+    }
+  }
+}
+```
+
+### Cline
+
+Open the MCP Servers panel in VS Code, choose **Configure MCP Servers**, and add to `cline_mcp_settings.json`. The `type` field is required — without it Cline falls back to the legacy SSE transport:
+
+```json
+{
+  "mcpServers": {
+    "stark-quant": {
+      "type": "streamableHttp",
+      "url": "https://stark-quant-api.pages.dev/mcp"
+    }
+  }
+}
+```
+
+Or use the local stdio bridge (Node.js ≥ 18):
+
+```json
+{
+  "mcpServers": {
+    "stark-quant": {
+      "command": "npx",
+      "args": ["-y", "stark-quant-mcp"]
+    }
+  }
+}
+```
+
+### Roo Code
+
+Add to the global `mcp_settings.json` (via **Edit Global MCP** in the MCP settings view) or to a project `.roo/mcp.json`. Roo Code spells the transport `streamable-http` (hyphenated, unlike Cline):
+
+```json
+{
+  "mcpServers": {
+    "stark-quant": {
+      "type": "streamable-http",
+      "url": "https://stark-quant-api.pages.dev/mcp"
+    }
+  }
+}
+```
+
+Or use the local stdio bridge (Node.js ≥ 18):
+
+```json
+{
+  "mcpServers": {
+    "stark-quant": {
+      "command": "npx",
+      "args": ["-y", "stark-quant-mcp"]
+    }
+  }
+}
+```
+
+### Codex CLI
+
+```bash
+codex mcp add stark-quant --url https://stark-quant-api.pages.dev/mcp
+```
+
+Or add to `~/.codex/config.toml` directly:
+
+```toml
+[mcp_servers.stark-quant]
+url = "https://stark-quant-api.pages.dev/mcp"
+```
+
+Or use the local stdio bridge (Node.js ≥ 18):
+
+```bash
+codex mcp add stark-quant -- npx -y stark-quant-mcp
+```
+
 ### Claude Code
 
 ```bash
