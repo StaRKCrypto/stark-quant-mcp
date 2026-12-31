@@ -11,6 +11,8 @@ Every response is fetched fresh from live upstream feeds. No mock or sample data
 ## Glama listing
 
 [![StaRK Quant Data MCP Server on Glama](https://glama.ai/mcp/servers/StaRKCrypto/stark-quant-mcp/badges/score.svg)](https://glama.ai/mcp/servers/StaRKCrypto/stark-quant-mcp)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-starkcrypto-stark-quant-mcp-fce26224/badge.svg)](https://www.tensorblock.co/mcp/servers/github-starkcrypto-stark-quant-mcp-fce26224)
+
 
 The server is listed on Glama: https://glama.ai/mcp/servers/StaRKCrypto/stark-quant-mcp. There you can browse its tools, check its quality score, and test it online with the [MCP Inspector](https://glama.ai/mcp/inspector) before installing it.
 
