@@ -8,6 +8,10 @@ Live crypto market data for AI agents — **Hyperliquid whale positions**, **per
 
 Every response is fetched fresh from live upstream feeds. No mock or sample data.
 
+<p align="center">
+  <img src="assets/dashboard.png" alt="StaRK Quant API developer portal and MCP playground" width="900">
+</p>
+
 ## Glama listing
 
 [![StaRK Quant Data MCP Server on Glama](https://glama.ai/mcp/servers/StaRKCrypto/stark-quant-mcp/badges/score.svg)](https://glama.ai/mcp/servers/StaRKCrypto/stark-quant-mcp)
@@ -240,3 +244,11 @@ Informational market data only. Not financial advice.
 ## License
 
 MIT
+
+## Contributing
+
+Issues and pull requests are welcome. A starter task is labelled [good first issue](https://github.com/StaRKCrypto/stark-quant-mcp/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22):
+
+- [#1 Add automated smoke tests for the stdio MCP bridge](https://github.com/StaRKCrypto/stark-quant-mcp/issues/1)
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for setup.
